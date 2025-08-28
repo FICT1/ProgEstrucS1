@@ -1,0 +1,14 @@
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\bin\Debug\net8.0\condicion1.exe
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\bin\Debug\net8.0\condicion1.deps.json
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\bin\Debug\net8.0\condicion1.runtimeconfig.json
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\bin\Debug\net8.0\condicion1.dll
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\bin\Debug\net8.0\condicion1.pdb
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\obj\Debug\net8.0\condicion1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\obj\Debug\net8.0\condicion1.AssemblyInfoInputs.cache
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\obj\Debug\net8.0\condicion1.AssemblyInfo.cs
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\obj\Debug\net8.0\condicion1.csproj.CoreCompileInputs.cache
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\obj\Debug\net8.0\condicion1.dll
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\obj\Debug\net8.0\refint\condicion1.dll
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\obj\Debug\net8.0\condicion1.pdb
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\obj\Debug\net8.0\condicion1.genruntimeconfig.cache
+C:\Users\isaqu\OneDrive\Desktop\IntProGram\2do Semestre\Semana 1\Miercoles\condicion1\obj\Debug\net8.0\ref\condicion1.dll
